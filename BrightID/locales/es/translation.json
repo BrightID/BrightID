@@ -410,12 +410,12 @@
         "upToDate": "BrightID está actualizado."
       },
       "title": {
-        "upToDate": "Buscar Actualizaciones"
+        "upToDate": "Comprobar actualización"
       }
     },
     "label": {
       "achievements": "Logros",
-      "checkForUpdates": "Buscar Actualizaciones",
+      "checkForUpdates": "Comprobar actualizaciones",
       "contactUs": "Contactanos",
       "copyExplorerCode": "Copiar Código de Explorer",
       "devices": "Dispositivos y redes",
