@@ -410,12 +410,12 @@
         "upToDate": "BrightID está actualizado."
       },
       "title": {
-        "upToDate": "Buscar Actualizaciones"
+        "upToDate": "Comprobar actualización"
       }
     },
     "label": {
       "achievements": "Logros",
-      "checkForUpdates": "Buscar Actualizaciones",
+      "checkForUpdates": "Comprobar actualizaciones",
       "contactUs": "Contactanos",
       "copyExplorerCode": "Copiar Código de Explorer",
       "devices": "Dispositivos y redes",
@@ -486,7 +486,7 @@
       "leaveGroup": "Salir del grupo"
     },
     "header": {
-      "groups": "grupos",
+      "groups": "Grupos",
       "inviteList": "Lista de invitados",
       "newGroup": "Nuevo Grupo"
     },
@@ -802,7 +802,7 @@
       "downloadingConnectionData": "Descargando datos de conexión",
       "expiresIn": "Expira en:",
       "pendingConnections": "Tienes {{count}} conexión pendiente",
-      "pendingConnections_plural": "Tienes {{count}} conexiónes pendientes",
+      "pendingConnections_plural": "Tienes {{count}} conexiones pendientes",
       "scanCode": "<text>Hola {{name}}, escanea un codigo</text><text>haz una nueva conexión hoy</text>"
     }
   },
@@ -816,7 +816,7 @@
     "error": {
       "mismatchId": "Tus conexiones de recuperación seleccionaron cuentas diferentes",
       "title": "Falló la recuperación de la cuenta",
-      "unknown": "Se ha producido un error desconocido"
+      "unknown": "Ha ocurrido un error desconocido"
     },
     "header": {
       "text": "Parte 1: Recuperar cuenta",
