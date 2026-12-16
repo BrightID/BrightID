@@ -34,5 +34,16 @@ target 'BrightID' do
       :mac_catalyst_enabled => false,
       # :ccache_enabled => true
     )
+
+    # fmt 11.0.2, the version React Native 0.77 ships, doesn't compile with
+    # Xcode 26's clang in C++20 mode: its consteval format-string checks fail
+    # in format-inl.h. In C++17 fmt skips those checks. When upgrading React
+    # Native, check whether its fmt still needs this.
+    installer.pods_project.targets.each do |target|
+      next unless target.name == 'fmt'
+      target.build_configurations.each do |build_config|
+        build_config.build_settings['CLANG_CXX_LANGUAGE_STANDARD'] = 'c++17'
+      end
+    end
   end
 end
