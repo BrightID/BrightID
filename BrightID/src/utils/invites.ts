@@ -106,7 +106,7 @@ export const getInvites =
       const invites: Array<Invite> = await Promise.all(
         inviteInfos.map(async (inviteInfo) => {
           const oldInvite = oldInvites.find(eqProps('id', inviteInfo));
-          if (oldInvite && (oldInvite.groupObj.name || !oldInvite.data)) {
+          if (oldInvite && (oldInvite.groupObj?.name || !oldInvite.data)) {
             return {
               ...inviteInfo,
               groupObj: oldInvite.groupObj,
@@ -122,7 +122,7 @@ export const getInvites =
         }),
       );
       // exclude invites where group could not be determined
-      return invites.filter((invite) => invite.group);
+      return invites.filter((invite) => invite.groupObj);
     } catch (err) {
       console.log(`error in getting invite info ${err.message}`);
       return [];
